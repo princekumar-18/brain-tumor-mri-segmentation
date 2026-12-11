@@ -4,3 +4,47 @@
 *.ptx
 *.cubin
 *.fatbin
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & Conda
+.env
+.venv/
+venv/
+env/
+.conda/
+
+# Spyder IDE & IPython artifacts
+.spyproject/
+*.spydata
+.ropeproject/
+
+# Medical imaging scans, model checkpoints, caches & generated outputs
+data/
+dataset/
+outputs/
+.monai_cache/
+monai_cache/
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.dcm
+*.mrml
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
