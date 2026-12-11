@@ -1,0 +1,7 @@
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+nibabel>=5.2.0
+opencv-python>=4.9.0
+torch>=2.3.0
+monai[nibabel,tqdm,einops]>=1.3.0
